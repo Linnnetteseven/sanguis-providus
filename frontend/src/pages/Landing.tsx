@@ -201,7 +201,7 @@ export default function Landing({ onSignedIn, onStartTour }: { onSignedIn: (user
         <div className="mx-auto flex max-w-[1120px] items-center justify-between gap-3 px-4 py-2.5 sm:px-6">
           <span className="flex items-center gap-2.5">
             <Logo />
-            <span className="text-[0.9375rem] font-semibold text-ink">{t.appName}</span>
+            <h1 className="text-[0.9375rem] leading-normal font-semibold tracking-normal text-ink">{t.appName}</h1>
           </span>
           <span className="flex items-center gap-2">
             <button type="button" onClick={onStartTour} className="inline-flex min-h-11 items-center rounded-control bg-sky px-3 text-sm font-medium text-ink hover:bg-[#5db9e0] sm:px-4">

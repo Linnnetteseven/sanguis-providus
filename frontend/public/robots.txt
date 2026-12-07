@@ -1,0 +1,8 @@
+# The public page may be indexed. The data addresses are for the app only.
+User-agent: *
+Allow: /
+Disallow: /api/
+Disallow: /fhir/
+Disallow: /export/
+
+Sitemap: https://sanguis-providus.vercel.app/sitemap.xml
